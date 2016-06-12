@@ -1,0 +1,4 @@
+Welcome to the awal-percobaan wiki!
+
+
+<script language="JavaScript">alert("Horas! Selamat Datang di LAPAK MINI bang muel")</script>
